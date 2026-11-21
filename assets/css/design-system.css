@@ -115,6 +115,7 @@ button,a,input,textarea{-webkit-tap-highlight-color:transparent;}
 .proj__when{flex-basis:100%;font-size:var(--fs-mono);color:var(--ink-3);}
 .proj__role{font-family:var(--ff-body);font-size:var(--fs-caption);color:var(--ink-3);margin-bottom:var(--sp-3);}
 .proj__desc{font-size:var(--fs-meta);line-height:1.65;}
+.proj__desc+.proj__desc{margin-top:var(--sp-3);}
 .proj__stat{margin-top:var(--sp-3);font-size:var(--fs-caption);}
 .proj__stat b{color:var(--ink);font-weight:600;}
 .proj__shot{grid-column:1;grid-row:2;min-width:0;padding-top:var(--sp-1);}

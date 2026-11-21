@@ -20,6 +20,7 @@ Key facts:
 - [CLboost case study](https://lion504.github.io/clboost-beyond-generation.html): AI cover-letter generator in six languages including right-to-left; frontend and DevOps lead
 - [Projector system rebuild](https://lion504.github.io/projector-rebuild.html): replaced an unsupported projector's Android 4.4 system with an own Android 7.1 build on the original kernel; 5 GHz Wi-Fi enabled, automatic rollback, built with cloud AI agents and a local model (November 2026)
 - [Self-hosted Linux lab](https://lion504.github.io/homelab.html): Ubuntu home lab for self-hosted applications, deployments and monitoring
+- Fruit ripeness grading with a 0.8B vision-language model: four LoRA add-ons for Qwen3.5-0.8B that name the fruit and grade banana, apple and tomato ripeness, offline with llama.cpp; model https://huggingface.co/timo6677/qwen3.5-0.8b-fruit-ripeness-lora, code https://github.com/Lion504/fruit-ripeness-vlm, DOI https://doi.org/10.5281/zenodo.24417897 (November 2026)
 - [More projects](https://lion504.github.io/projects.html): JobAio, MoneyMoves, Airport Simulation, Drakula-v2
 
 ## About
