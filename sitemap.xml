@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://lion504.github.io/work.html</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lion504.github.io/work.html"/>
     <xhtml:link rel="alternate" hreflang="fi" href="https://lion504.github.io/fi/work.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lion504.github.io/work.html"/>
@@ -114,7 +114,7 @@
   </url>
   <url>
     <loc>https://lion504.github.io/notes.html</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lion504.github.io/notes.html"/>
     <xhtml:link rel="alternate" hreflang="fi" href="https://lion504.github.io/fi/notes.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lion504.github.io/notes.html"/>
@@ -195,6 +195,20 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lion504.github.io/homelab.html"/>
     <xhtml:link rel="alternate" hreflang="fi" href="https://lion504.github.io/fi/homelab.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lion504.github.io/homelab.html"/>
+  </url>
+  <url>
+    <loc>https://lion504.github.io/fruit-ripeness.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lion504.github.io/fruit-ripeness.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://lion504.github.io/fi/fruit-ripeness.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lion504.github.io/fruit-ripeness.html"/>
+  </url>
+  <url>
+    <loc>https://lion504.github.io/fi/fruit-ripeness.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lion504.github.io/fruit-ripeness.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://lion504.github.io/fi/fruit-ripeness.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lion504.github.io/fruit-ripeness.html"/>
   </url>
   <url>
     <loc>https://lion504.github.io/projector-rebuild.html</loc>
